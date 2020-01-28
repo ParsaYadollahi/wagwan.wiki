@@ -14,7 +14,7 @@ The reason I decided to build this project was mentioned above. But it was also 
 There are many aspects of a full-stack project that I assumed not important and neglected to learn them.
 
 ## User Stories
-"It's cool and all, but what if I wanted to reset my password" - User
+"It's cool and all, but what if I wanted to reset my password" - Friend 5 seconds into me showing in my project.<br />
 I went around asking individuals for their perspective on the app and each one would review it differently and give constructive feedback on features that I could implement. This sheds light and brings awareness to the importance of evaluating the overall app experience from the users' point of view before releasing any product.
 
 ## Acceptance criteria
