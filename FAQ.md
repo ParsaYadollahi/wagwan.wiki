@@ -7,7 +7,8 @@ You need to create your own account or if you already have one, just login and t
 No, verifying your email isn't a feature I've implemented yet. So you can create an account with anything containing <word>@<mail>.com
 
 ### Can I reset my password?
-Not yet, this is my next feature I will implement
+~~Not yet, this is the next feature I will implement~~ <br />
+Added this feature. You can now reset your password in the login page by clicking `reset password`
 
 ### Can I post pictures?
 No, this wasn't the purpose of this project and falls a little bit beyond what I wanted it to do. Maybe in the future.
